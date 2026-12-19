@@ -68,6 +68,6 @@ jobs:
           fi
 
       - name: Run linters
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: latest
